@@ -1,0 +1,130 @@
+.replicawp-card {
+  background: #fff;
+  border: 1px solid #dcdcde;
+  padding: 16px;
+  border-radius: 8px;
+  max-width: 780px;
+}
+.replicawp-row {
+  display: block;
+  margin: 8px 0;
+}
+.replicawp-status {
+  margin-left: 10px;
+}
+.replicawp-progress {
+  margin-top: 14px;
+}
+.replicawp-progressbar {
+  height: 12px;
+  background: #f0f0f1;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid #dcdcde;
+}
+.replicawp-progressbar-inner {
+  height: 100%;
+  background: #2271b1;
+  width: 0%;
+  transition: width 0.2s ease;
+}
+.replicawp-log {
+  background: #0b1020;
+  color: #c9d1d9;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+  max-height: 260px;
+  overflow: auto;
+  font-size: 12px;
+}
+
+.replicawp-presets {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  max-width: 1100px;
+  margin-bottom: 24px;
+}
+
+/* Stack on smaller screens */
+@media (max-width: 900px) {
+  .replicawp-presets {
+    grid-template-columns: 1fr;
+  }
+}
+
+.replicawp-preset-card {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 16px;
+  border: 1px solid #ccd0d4;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.replicawp-preset-card input {
+  margin-bottom: 6px;
+}
+
+.replicawp-preset-card:hover {
+  border-color: #2271b1;
+}
+
+.replicawp-preset-card input:checked + strong {
+  color: #2271b1;
+}
+
+.replicawp-preset-card input + strong {
+  font-size: 16px;
+}
+
+.replicawp-preset-desc {
+  color: #50575e;
+  font-size: 13px;
+}
+
+.replicawp-preset-card input {
+  margin-bottom: 8px;
+}
+
+.replicawp-preset-card:has(input:checked) {
+  border-color: #2271b1;
+  box-shadow: 0 0 0 1px #2271b1;
+}
+
+.replicawp-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 24px;
+  align-items: start;
+  max-width: 1400px;
+}
+
+/* Main column */
+.replicawp-main {
+  min-width: 0;
+}
+
+/* Sidebar */
+.replicawp-sidebar {
+  position: sticky;
+  top: 32px;
+}
+
+/* Stack on smaller screens */
+@media (max-width: 1100px) {
+  .replicawp-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .replicawp-sidebar {
+    position: static;
+  }
+}
+
+#replicawp_start {
+  margin: 1em 0;
+}
